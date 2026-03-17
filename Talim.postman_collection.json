@@ -1,0 +1,757 @@
+{
+  "info": {
+    "_postman_id": "6c91fc7f-b30e-4eff-815c-33ca3285fb01",
+    "name": "Talim",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "41850885"
+  },
+  "item": [
+    {
+      "name": "Unversitet",
+      "item": [
+        {
+          "name": "Create Unversitet",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Toshkent davlat yuridik unversiteti\",\n    \"foundedYear\": \"1970-10-18\",\n    \"location\": \"Toshkent shaxar\",\n    \"rector\": \"Fazliddin Abduraximov\",\n    \"official_site\": \"yurist.uz\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/unversitet/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "unversitet",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get all unver",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Toshkent davlat iqtisodiyot unversiteti\",\n    \"foundedYear\":\"1930-01-01\",\n    \"location\":\"Toshkent shaxar\",\n    \"rector\":\"Fazliddin Abduraximov\",\n    \"official_site\":\"tsue.uz\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/unversitet/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "unversitet",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get by id unver",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Toshkent davlat iqtisodiyot unversiteti\",\n    \"foundedYear\":\"1924-01-01\",\n    \"location\":\"Toshkent shaxar\",\n    \"rector\":\"Fazliddin Abduraximov\",\n    \"official_site\":\"tsue.uz\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/unversitet/69b6cabeb19642aa9168efc2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "unversitet",
+                "69b6cabeb19642aa9168efc2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update unversitet",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Toshkent davlat iqtisodiyot unversiteti\",\n    \"foundedYear\":\"1930-01-01\",\n    \"location\":\"Toshkent shaxar\",\n    \"rector\":\"Fazliddin Abduraximov\",\n    \"official_site\":\"tsue.uz\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/unversitet/69b6cabeb19642aa9168efc2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "unversitet",
+                "69b6cabeb19642aa9168efc2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete Unversetet",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Toshkent davlat iqtisodiyot unversiteti\",\n    \"foundedYear\":\"1924-01-01\",\n    \"location\":\"Toshkent shaxar\",\n    \"rector\":\"Fazliddin Abduraximov\",\n    \"official_site\":\"tsue.uz\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/unversitet/69b71d567f98032177a136ef",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "unversitet",
+                "69b71d567f98032177a136ef"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Faculty",
+      "item": [
+        {
+          "name": "create",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Jinoyat va xuqiq ishlari boyicha\",\n    \"dean\":\"Fazliddin Abduraximov\",\n    \"unversity_id\":\"69b7574c64db95b19d5e6101\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/faculty/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "faculty",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/faculty/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "faculty",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get by id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/faculty/69b758eec865df91d44bc3b7",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "faculty",
+                "69b758eec865df91d44bc3b7"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Jinoyat va xuqiq ishlari\",\n    \"dean\":\"Fazliddin Abduraximov\",\n    \"unversity_id\":\"69b7574c64db95b19d5e6101\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/faculty/69b758eec865df91d44bc3b7",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "faculty",
+                "69b758eec865df91d44bc3b7"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/faculty/69b758eec865df91d44bc3b7",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "faculty",
+                "69b758eec865df91d44bc3b7"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Direction",
+      "item": [
+        {
+          "name": "create",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"bank ishi avdid\",\n    \"head_of_department\": \"Fazliddin Abduraximov\",\n    \"duration\": 4,\n    \"faculty_id\": \"69b74db3b20f90a893420b5f\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/direction/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "direction",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"bugalterya\",\n    \"head_of_department\": \"Fazliddin Abduraximov\",\n    \"duration\": 4,\n    \"faculty_id\": \"69b74db3b20f90a893420b5f\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/direction/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "direction",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get by id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/direction/69b8129a8bbcb9d55d59bdc2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "direction",
+                "69b8129a8bbcb9d55d59bdc2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"bank ishi audid\",\n    \"head_of_department\": \"Fazliddin Abduraximov\",\n    \"duration\": 4,\n    \"faculty_id\": \"69b74db3b20f90a893420b5f\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/direction/69b8129a8bbcb9d55d59bdc2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "direction",
+                "69b8129a8bbcb9d55d59bdc2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"bank ishi audid\",\n    \"head_of_department\": \"Fazliddin Abduraximov\",\n    \"duration\": 4,\n    \"faculty_id\": \"69b74db3b20f90a893420b5f\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/direction/69b826bd0a1126dfbe48b978",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "direction",
+                "69b826bd0a1126dfbe48b978"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Group",
+      "item": [
+        {
+          "name": "create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"JIXIM 71-1/24\",\n    \"direction_id\": \"69b7607ec92219b0c4f53b99\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/group/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "group",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/group/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "group",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get by id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/group/69b83eb12056e1769127afb3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "group",
+                "69b83eb12056e1769127afb3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"JIXIM 71-1/24\",\n    \"direction_id\": \"69b776ad8fe11335dc5fcd44\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/group/69b83eb12056e1769127afb3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "group",
+                "69b83eb12056e1769127afb3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"JIXIM 71-1/23\",\n    \"direction_id\": \"69b7607ec92219b0c4f53b99\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/group/69b8280f1fd2647774deb588",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "group",
+                "69b8280f1fd2647774deb588"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Student",
+      "item": [
+        {
+          "name": "create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"fullname\": \"Fazliddin Abduraximov\",\n    \"age\": 30,\n    \"email\": \"fazliddin4@gamil.com\",\n    \"phone\": \"+998906003073\",\n    \"gender\": \"male\",\n    \"gpa\": 5,\n    \"group_id\": \"69b83eb12056e1769127afb3\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/student/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "student",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get all",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/student/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "student",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get by id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/student/69b88ca0892ad785609b8724",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "student",
+                "69b88ca0892ad785609b8724"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"fullname\": \"Fazliddin Abduraximov\",\n    \"age\": 29,\n    \"email\": \"fazliddin8@gamil.com\",\n    \"phone\": \"+998906003073\",\n    \"gender\": \"male\",\n    \"gpa\": 5,\n    \"group_id\": \"69b83eb12056e1769127afb3\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/student/69b8dc48d2fe14ef3c00835a",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "student",
+                "69b8dc48d2fe14ef3c00835a"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/student/69b8dc48d2fe14ef3c00835a",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "student",
+                "69b8dc48d2fe14ef3c00835a"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
